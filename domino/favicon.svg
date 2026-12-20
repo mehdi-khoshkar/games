@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <ellipse cx="32" cy="32" rx="31" ry="31" fill="#000099"/>
+  <ellipse cx="32" cy="32" rx="27" ry="27" fill="#fff"/>
+  <ellipse cx="32" cy="32" rx="24" ry="24" fill="#0033CC"/>
+  <ellipse cx="32" cy="30" rx="20" ry="14" fill="#E31E24"/>
+  <text x="32" y="34" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="900" font-family="Tahoma,Arial,sans-serif" fill="#fff">D</text>
+</svg>
